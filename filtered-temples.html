@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Diego Mejias">
+    <meta name="description"
+        content="A responsive web page that displays a gallery of temples with images and captions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/filtered-temples.css">
+    <link rel="stylesheet" href="styles/filtered-temples-large.css">
+    <script src="scripts/filtered-temples.js" defer></script>
+    <title>Temple Album</title>
+</head>
+
+<body>
+    <header>
+        <h1>Temple Album</h1>
+        <button id="menuButton" aria-label="Menu Button">☰</button>
+        <nav>
+            <ul>
+                <li><a href="#" data-filter="home">Home</a></li>
+                <li><a href="#" data-filter="old">Old</a></li>
+                <li><a href="#" data-filter="new">New</a></li>
+                <li><a href="#" data-filter="large">Large</a></li>
+                <li><a href="#" data-filter="small">Small</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Home</h2>
+        <div class="gallery">
+
+        </div>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Diego Mejias - Buenos Aires, Argentina</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
