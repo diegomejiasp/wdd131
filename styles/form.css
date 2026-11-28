@@ -197,3 +197,19 @@ footer p {
     color: #e2e8f0;
     font-size: 0.85rem;
 }
+
+@media screen and (min-width: 640px) {
+    main {
+        margin: 2.5rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .review-form,
+    .confirmation-card {
+        padding: 2rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
