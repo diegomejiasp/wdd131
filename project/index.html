@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Diego Mejias">
+    <meta name="description"
+        content="Urban Style offers modern, versatile fashion for men and women. Discover our curated collection of everyday essentials and tailored pieces.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <script src="./scripts/main.js" defer></script>
+    <title>Urban Style | Home</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-brand">
+            <img src="./images/logo.jpg" alt="Urban Style Logo" width="42" height="42">
+            <span class="brand-title">Urban Style</span>
+        </div>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero-box">
+            <div class="hero-content">
+                <h1>Discover your style</h1>
+                <p>Modern fashion for men and women. Clean cuts, comfortable fabrics, and timeless neutrals designed for
+                    everyday confidence.</p>
+                <a href="collection.html" class="btn">Explore collection</a>
+            </div>
+            <div class="hero-image">
+                <img src="./images/hero.jpg" alt="Modern urban fashion collection for men and women" width="540"
+                    height="360">
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-heading">Featured Pieces</h2>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <img src="./images/men-shirt.jpg" alt="Men's Classic Linen Shirt" width="320" height="220"
+                        loading="lazy">
+                    <h3>Classic Linen Shirt</h3>
+                    <p>$45.00</p>
+                </article>
+                <article class="featured-card">
+                    <img src="./images/women-blazer.jpg" alt="Women's Tailored Sand Blazer" width="320" height="220"
+                        loading="lazy">
+                    <h3>Tailored Sand Blazer</h3>
+                    <p>$78.00</p>
+                </article>
+                <article class="featured-card">
+                    <img src="./images/men-pants.jpg" alt="Slim Fit Dress Pants" width="320" height="220"
+                        loading="lazy">
+                    <h3>Slim Fit Dress Pants</h3>
+                    <p>$62.00</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Urban Style © <span id="currentyear"></span> | Diego Mejias | <a href="references.html">References</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Diego Mejias">
+    <meta name="description"
+        content="Browse the Urban Style clothing collection for men and women. Filter by category, search items, check available sizes, and manage your shopping cart.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <script src="./scripts/main.js" defer></script>
+    <script src="./scripts/collection.js" defer></script>
+    <title>Urban Style | Collection</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-brand">
+            <img src="./images/logo.jpg" alt="Urban Style Logo" width="42" height="42">
+            <span class="brand-title">Urban Style</span>
+        </div>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html" class="active" aria-current="page">Collection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1 class="section-heading">Our Collection</h1>
+
+        <section class="filter-bar" aria-label="Product Filters">
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-btn" data-category="men" aria-pressed="false">Men</button>
+                <button type="button" class="filter-btn" data-category="women" aria-pressed="false">Women</button>
+            </div>
+            <input type="search" id="search-input" class="search-input"
+                placeholder="Search clothing (e.g., Dress Pants)..." aria-label="Search clothing">
+        </section>
+
+        <div class="collection-layout">
+            <section aria-label="Product Catalog">
+                <div id="product-grid" class="product-grid"></div>
+            </section>
+
+            <aside class="cart-sidebar" aria-label="Shopping Cart">
+                <h2>Shopping Cart <span id="cart-count" class="cart-badge">0</span></h2>
+                <ul id="cart-items" class="cart-items"></ul>
+                <div class="cart-summary">
+                    <p id="cart-total" class="cart-total">Total: $0.00</p>
+                    <button type="button" id="checkout-btn" class="checkout-btn">Simulated Checkout</button>
+                </div>
+                <div id="checkout-message" class="status-message hidden" role="status" aria-live="polite"></div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>Urban Style © <span id="currentyear"></span> | Diego Mejias | <a href="references.html">References</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
